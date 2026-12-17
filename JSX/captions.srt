@@ -1,0 +1,59 @@
+1
+00:00:00,300 --> 00:00:02,600
+Where is my money going?
+
+2
+00:00:03,100 --> 00:00:07,000
+Meet Pesa Tracker. Your M-PESA and Airtel Money, tracked automatically.
+
+3
+00:00:07,400 --> 00:00:11,800
+Your dashboard shows this month's spending, and your week at a glance.
+
+4
+00:00:12,200 --> 00:00:16,900
+Tap any payment, like this Java House coffee, to fix its category instantly.
+
+5
+00:00:17,200 --> 00:00:21,800
+Analytics breaks down your income, expenses, and top spending categories.
+
+6
+00:00:22,200 --> 00:00:25,900
+Expense Categories groups every payment for easy review.
+
+7
+00:00:26,200 --> 00:00:29,900
+In Settings, add your photo and personalize your name.
+
+8
+00:00:30,200 --> 00:00:34,900
+Pick Light, Dark, or AMOLED, which saves battery on OLED screens.
+
+9
+00:00:35,300 --> 00:00:39,500
+Chat with your wallet. Ask, what was my biggest expense this month?
+
+10
+00:00:39,900 --> 00:00:41,800
+Answered instantly.
+
+11
+00:00:42,200 --> 00:00:45,800
+Export your full ledger to CSV in one tap.
+
+12
+00:00:47,400 --> 00:00:50,000
+Free covers your full ledger and SMS sync.
+
+13
+00:00:50,300 --> 00:00:53,000
+Pro, 200 shillings, adds search, dark mode, and CSV.
+
+14
+00:00:53,300 --> 00:00:56,600
+Pro Max, 500 shillings, adds AI chat and fee audits.
+
+15
+00:00:57,200 --> 00:00:59,800
+Pesa Tracker. Know where your money goes.

@@ -1,0 +1,31 @@
+PESA TRACKER - 60 SECOND PROMO - VOICE-OVER SCRIPT
+Voice: warm, confident, friendly. Pace: natural, about 150 words per minute.
+
+--- FULL SCRIPT (paste this into your text-to-speech tool) ---
+
+Where is my money going? Meet Pesa Tracker. Your M-PESA and Airtel Money, tracked automatically. Your dashboard shows this month's spending, and your week at a glance. Tap any payment, like this Java House coffee, to fix its category instantly. Analytics breaks down your income, expenses, and top spending categories. Expense Categories groups every payment for easy review. In Settings, add your photo and personalize your name. Pick Light, Dark, or AMOLED, which saves battery on OLED screens. Chat with your wallet. Ask, what was my biggest expense this month? Answered instantly. Export your full ledger to CSV in one tap. Free covers your full ledger and SMS sync. Pro, 200 shillings, adds search, dark mode, and CSV. Pro Max, 500 shillings, adds AI chat and fee audits. Pesa Tracker. Know where your money goes.
+
+--- TIMED LINES (when each line should start and end in the video) ---
+
+[00.3s - 02.6s]  Where is my money going?
+[03.1s - 07.0s]  Meet Pesa Tracker. Your M-PESA and Airtel Money, tracked automatically.
+[07.4s - 11.8s]  Your dashboard shows this month's spending, and your week at a glance.
+[12.2s - 16.9s]  Tap any payment, like this Java House coffee, to fix its category instantly.
+[17.2s - 21.8s]  Analytics breaks down your income, expenses, and top spending categories.
+[22.2s - 25.9s]  Expense Categories groups every payment for easy review.
+[26.2s - 29.9s]  In Settings, add your photo and personalize your name.
+[30.2s - 34.9s]  Pick Light, Dark, or AMOLED, which saves battery on OLED screens.
+[35.3s - 39.5s]  Chat with your wallet. Ask, what was my biggest expense this month?
+[39.9s - 41.8s]  Answered instantly.
+[42.2s - 45.8s]  Export your full ledger to CSV in one tap.
+[47.4s - 50.0s]  Free covers your full ledger and SMS sync.
+[50.3s - 53.0s]  Pro, 200 shillings, adds search, dark mode, and CSV.
+[53.3s - 56.6s]  Pro Max, 500 shillings, adds AI chat and fee audits.
+[57.2s - 59.8s]  Pesa Tracker. Know where your money goes.
+
+--- HOW TO USE ---
+Option A (easiest): paste the full script above, create one audio file, and save it as
+public/voiceover.mp3. Then open src/Promo.jsx and change VOICEOVER_FILE from null to "voiceover.mp3".
+
+Option B (best timing): create each line as its own audio clip, then place each clip in a free
+editor (CapCut, DaVinci Resolve) at the start time shown above, and add the finished audio to the MP4.
